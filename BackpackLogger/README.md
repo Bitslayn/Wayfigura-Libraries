@@ -2,6 +2,8 @@
 
 # Description
 
+!! This script is deprecated and will no longer be maintained !!
+
 This script logs a message whenever anyone modifies your backpack contents. Gives you information like which slot this item was from, or the amount of items moved.
 
 # Setup
