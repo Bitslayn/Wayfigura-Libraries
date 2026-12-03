@@ -6,6 +6,8 @@ This script allows you to color your nickname in the Wayfarer game chat. It does
 
 You must store your nickname as well as the color you want your nickname to be.
 
+Unless a player's avatar is loaded on your client, they will not register their nickname for you. Use the Avatar Forceloader script to fix this.
+
 # Setup
 
 - Download and install the script to your avatar
